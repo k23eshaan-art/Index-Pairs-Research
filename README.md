@@ -1,5 +1,5 @@
 # Index-Pairs-Research
-Important research by Eshaan Kumar concerning key foundations of statistical arbitrage systems
+Statistical arbitrage research by **Eshaan Kumar** · [Research portfolio](https://k23eshaan-art.github.io/quant-research/)
 
 ## Index pairs under the microscope
 
